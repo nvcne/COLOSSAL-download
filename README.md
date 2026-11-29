@@ -1,6 +1,8 @@
 # COLOSSAL-download
 =====================
 
+||Check Releases and download v0.1-test.
+
 How to play
 1. Unzip the whole folder first (right-click the zip > Extract All).
    Running it from inside the zip won't work.
